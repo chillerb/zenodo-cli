@@ -31,7 +31,7 @@ uv sync
 
 # via pip
 pip install -e .
-``
+```
 
 ## Related
 
