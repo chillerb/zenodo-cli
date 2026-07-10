@@ -1,0 +1,20 @@
+[project]
+name = "zenodo-cli"
+version = "0.1.0"
+description = "Simple Zenodo Upload CLI"
+readme = "README.md"
+authors = [
+    { name = "Bjarne C. Hiller", email = "bjarne.hiller@uni-rostock.de" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.34.2",
+    "typer>=0.26.8",
+]
+
+[project.scripts]
+zenodo-cli = "zenodo_cli.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.10.0,<0.11.0"]
+build-backend = "uv_build"
